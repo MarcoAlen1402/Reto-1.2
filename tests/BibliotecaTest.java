@@ -27,5 +27,6 @@ public class BibliotecaTest {
         try { b.agregar(" ", "Autor"); } catch (IllegalArgumentException ex) { invalido = true; }
         comprobar(invalido && b.listar().size() == 1, "Validación de título vacío");
         System.out.println(pruebas + " pruebas superadas.");
+        boolean tigre = false;
     }
 }
