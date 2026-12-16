@@ -28,5 +28,6 @@ public class BibliotecaTest {
         comprobar(invalido && b.listar().size() == 1, "Validación de título vacío");
         System.out.println(pruebas + " pruebas superadas.");
         System.out.println("hola");
+        System.out.println("Adios");
     }
 }
