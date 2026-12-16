@@ -11,3 +11,23 @@ El programa está dividido en tres clases para separar interfaz, datos y lógica
 `Main` llama a los métodos de `Biblioteca`; esta clase utiliza un `LinkedHashMap<Integer, Libro>` para almacenar los libros y conservar el orden de inserción. Un libro está disponible cuando `prestatario` es `null`. Al prestar o devolver, se crea un nuevo record con el estado actualizado. El ID es secuencial y no se reutiliza durante una ejecución.
 
 Los datos residen en RAM. Esta versión no implementa búsquedas, categorías, plazos de devolución ni persistencia en disco. Son posibilidades de mejora, no requisitos obligatorios: cada alumno debe imaginar tres mejoras propias para el Reto 1.2.
+
+## Mejora v1.1: búsqueda de libros
+
+### Objetivo
+Permitir al usuario localizar libros del catálogo por título o por autor sin recorrer la lista completa.
+
+### Requisitos
+- Buscar por título y por autor, de forma independiente.
+- La coincidencia es parcial: buscar "quijote" encuentra "Don Quijote de la Mancha".
+- No distingue mayúsculas de minúsculas.
+- Si no hay coincidencias, el resultado es una lista vacía.
+- Una cadena `null` o vacía devuelve una lista vacía, sin lanzar excepciones.
+- Los resultados mantienen el orden de inserción del catálogo.
+
+### Archivos afectados
+| Archivo | Cambio |
+|---|---|
+| `Biblioteca.java` | Nuevos métodos de búsqueda. |
+| `Main.java` | Nueva opción "Buscar libro" en el menú. |
+| `BibliotecaTest.java` | Pruebas de búsqueda (Issue de TEST). |
