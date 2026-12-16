@@ -20,6 +20,7 @@ public class Biblioteca {
     public List<Libro> listar() {
         return new ArrayList<>(libros.values());
         System.out.println("Buenos");
+        System.out.println("dias");
     }
 
     public boolean prestar(int id, String persona) {
