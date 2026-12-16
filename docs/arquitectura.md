@@ -14,3 +14,4 @@ Los datos residen en RAM. Esta versión no implementa búsquedas, categorías, p
 
 
 hola
+adios
