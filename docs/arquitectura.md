@@ -50,3 +50,6 @@ Permitir al usuario localizar libros del catálogo por título o por autor sin r
 | `buscarPorTitulo("")` | cualquiera | lista vacía |
 holis
 arbol
+
+hola
+adios
