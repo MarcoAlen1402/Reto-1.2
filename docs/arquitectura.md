@@ -31,3 +31,20 @@ Permitir al usuario localizar libros del catálogo por título o por autor sin r
 | `Biblioteca.java` | Nuevos métodos de búsqueda. |
 | `Main.java` | Nueva opción "Buscar libro" en el menú. |
 | `BibliotecaTest.java` | Pruebas de búsqueda (Issue de TEST). |
+
+### Diseño
+`Biblioteca` recorre `libros.values()` y compara el texto buscado con el título o el autor de cada `Libro`, ambos convertidos a minúsculas, usando `contains`. Los coincidentes se guardan en una lista en el orden en que se recorren, que es el de inserción gracias al `LinkedHashMap`. `Main` solo lee el texto, llama al método y muestra el resultado, sin lógica de búsqueda.
+
+| Método | Parámetro | Devuelve |
+|---|---|---|
+| `buscarPorTitulo(String texto)` | Texto a buscar en el título. | `List<Libro>` |
+| `buscarPorAutor(String texto)` | Texto a buscar en el autor. | `List<Libro>` |
+
+### Ejemplos
+| Búsqueda | Catálogo | Resultado esperado |
+|---|---|---|
+| `buscarPorTitulo("quijote")` | "Don Quijote de la Mancha" | 1 libro |
+| `buscarPorTitulo("QUIJOTE")` | "Don Quijote de la Mancha" | 1 libro |
+| `buscarPorAutor("cervan")` | autor "Miguel de Cervantes" | 1 libro |
+| `buscarPorTitulo("zzz")` | cualquiera | lista vacía |
+| `buscarPorTitulo("")` | cualquiera | lista vacía |
