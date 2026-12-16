@@ -9,6 +9,7 @@ import java.util.Map;
 public class Biblioteca {
     private final Map<Integer, Libro> libros = new LinkedHashMap<>();
     private int siguienteId = 1;
+    
 
     public Libro agregar(String titulo, String autor) {
         Libro libro = new Libro(siguienteId, validar(titulo), validar(autor), null);
@@ -18,6 +19,7 @@ public class Biblioteca {
 
     public List<Libro> listar() {
         return new ArrayList<>(libros.values());
+        System.out.println("Buenos");
     }
 
     public boolean prestar(int id, String persona) {
@@ -46,5 +48,7 @@ public class Biblioteca {
             throw new IllegalArgumentException("El texto no puede estar vacío.");
         }
         return texto.strip();
+        
     }
+    
 }
