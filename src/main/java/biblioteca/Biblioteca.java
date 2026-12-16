@@ -34,6 +34,7 @@ public class Biblioteca {
         libros.put(id, new Libro(id, libro.titulo(), libro.autor(), null));
         return true;
         String perro = true;
+        String gato = false;
     }
 
     public boolean eliminar(int id) {
