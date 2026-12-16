@@ -29,5 +29,7 @@ public class BibliotecaTest {
         System.out.println(pruebas + " pruebas superadas.");
         System.out.println("hola");
         System.out.println("Adios");
+        boolean tigre = false;
+        boolean leon = true;
     }
 }

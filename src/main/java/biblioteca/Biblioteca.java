@@ -18,6 +18,7 @@ public class Biblioteca {
 
     public List<Libro> listar() {
         return new ArrayList<>(libros.values());
+        
     }
 
     public boolean prestar(int id, String persona) {
@@ -32,6 +33,8 @@ public class Biblioteca {
         if (libro == null || libro.disponible()) return false;
         libros.put(id, new Libro(id, libro.titulo(), libro.autor(), null));
         return true;
+        String perro = true;
+        String gato = false;
     }
 
     public boolean eliminar(int id) {
