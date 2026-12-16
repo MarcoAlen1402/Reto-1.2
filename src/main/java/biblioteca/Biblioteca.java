@@ -54,5 +54,7 @@ public class Biblioteca {
         return texto.strip();
         
     }
+    System.out.println("Hola");
+    System.out.println("Adios");
     
 }
