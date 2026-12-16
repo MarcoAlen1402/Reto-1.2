@@ -13,3 +13,4 @@ El programa está dividido en tres clases para separar interfaz, datos y lógica
 Los datos residen en RAM. Esta versión no implementa búsquedas, categorías, plazos de devolución ni persistencia en disco. Son posibilidades de mejora, no requisitos obligatorios: cada alumno debe imaginar tres mejoras propias para el Reto 1.2.
 
 holis
+arbol
