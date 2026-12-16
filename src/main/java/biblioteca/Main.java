@@ -51,6 +51,7 @@ public class Main {
                 } catch (java.util.NoSuchElementException ex) {
                     return;
                 }
+                System.out.println("Buenos dias");
             }
         }
     }
